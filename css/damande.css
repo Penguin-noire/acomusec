@@ -1,0 +1,101 @@
+@import url("colorVar.css");
+
+body
+{
+    background-color: var(--text-color-orange);
+    width: 100%;
+    height: 100vh;
+}
+
+.demande{
+    background-color: var(--text-color-white);
+    width: 70%;
+    height: 80vh;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    border-radius: 4px;
+    box-shadow: 3px 2px 2px 3px rgba(0, 0, 0, 0.1);
+}
+.demande .part{
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+}
+.demande .part .col-1
+{
+    height: 80vh;
+}
+.demande .part .col-1 img{
+    width: 100%;
+    height: 96%;
+    object-fit: cover;
+    border-radius: 2px;
+}
+.demande .part .col-2{
+    width: 800px;
+    position: relative;
+}
+.demande .part .col-2 form{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    width: 100%;
+    
+}
+.demande .part .col-2 form input
+{
+    height: 40px;
+    margin: 10px 0 10px 0;
+    outline: none;
+
+}
+.demande .part .col-2 form label
+{
+    color: var(--text-color-black-filtre);
+}
+.demande .part .col-2 form input[type="submit"]
+{
+    border: none;
+    background-color: rgb(3, 90, 3);
+    color: var(--text-color-white);
+    font-size: 20px;
+    border-radius: 2px;
+}
+.demande .part .col-2 form input[type="submit"]:hover
+{
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .4s  ease-in-out;
+    background-color: green;
+}
+.demande .part .col-2 form .imag
+{
+    width: 150px;
+}
+.demande .part .col-2 .imag a img
+{
+    width: 100%;
+    margin: 0 0 15px;
+    margin-left: 200px;
+}
+#ret{
+    position: absolute;
+    color: var(--text-color-white);
+    border: 1px solid var(--text-color-white);
+    padding: 5px;
+    border-radius: 10px;
+    top: 20px;
+    left: 20px;
+    background-color: rgba(0, 0, 0, 0.144);
+}
+#ret:hover
+{
+    color: var(--text-color-black);
+    background-color: var(--text-color-white);
+    cursor: pointer;
+}

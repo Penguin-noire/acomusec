@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/jpg" href="icon/icon-ecomusec.jpg">
+    <link rel="stylesheet" href="css/loginregistre.css">
+    <title>login</title>
+</head>
+<body>
+
+    <div class="grand-form">
+        <div class="form">
+            <form method="post" enctype="multipart/form-data">
+                <div class="logo">
+                    <a href="index.html"><img src="icon/icon-ecomusec.jpg" alt="icon"></a>
+                </div>
+
+                <div class="adresse">
+                    <label>Identifiant :</label>
+                    <div class="sous-adresse">
+                        <input type="text" name="adresse" placeholder="Entre votre Identifiant..">
+                        <img src="icon/user.png" alt="us">
+                    </div>
+                </div>
+
+                <div class="adresse">
+                    <label>Mot de Pass :</label>
+                    <div class="sous-adresse">
+                        <input type="password" name="adresse" placeholder="Mot de Pass ici..." id="passshow" >
+                        <img src="icon/eye_hide.png" alt="usicon" id="icon_pass">
+                    </div>
+                </div>
+
+                <div class="forgot">
+                    <div class="co1">
+                        <input type="checkbox"> <label>Se souvenir</label>
+                    </div>
+                    <div class="co2">
+                        <a href="#">Mot de pass oublié?</a>
+                    </div>
+                </div>
+
+                <div class="connexion">
+                    <input type="submit" name="btn" value="Connexion">
+                </div>
+
+                <div class="compte">
+                    <p>Vous n'avez pas de Compte Acomusec. <span class="sho">Crée un compte</span> </p>
+                </div>
+
+            </form>
+        </div>
+        <div class="registre">
+            <div class="sous-registre">
+                <form action="" method="post">
+                    <h3>Registre Account</h3>
+                    <div class="di-1">
+                        <label>Nom:</label>
+                        <input type="text" placeholder="Nom">
+                    </div>
+
+                    <div class="di-1">
+                        <label>Prenom:</label>
+                        <input type="text" placeholder="Prenom">
+                    </div>
+
+                    <div class="di-1">
+                        <label>Mail</label>
+                        <input type="text" placeholder="Votre Mail">
+                    </div>
+
+                    <div class="di-1">
+                        <label>Identifiant:</label>
+                        <input type="text" placeholder="Identifiant">
+                    </div>
+
+                    <div class="di-1">
+                        <label>Mot de Pass</label>
+                        <input type="text" placeholder="Mot de pass">
+                    </div>
+
+                    <div class="di-1">
+                        <label>Confirmer le mot de Pass</label>
+                        <input type="text" placeholder="Confirmation du mot de pass">
+                    </div>
+
+                    <div class="di-2">
+                        <input type="submit" value="Valider" name="btn">
+                    </div>
+
+                    <div class="di-3">
+                        <img src="icon/icon-ecomusec.jpg" alt="vw">
+                    </div>
+
+                </form>
+
+                <div class="back">
+                    <img src="imagebackground/1.jpg" alt="tt">
+                    <div class="text">
+                        <h1>Acomusec</h1>
+                        <p>
+                            Retour génial sur le compte Acomusec veiller crée un compte Acomusec,
+                             pour devenir le premier a avoir les meilleurs Architecture Design ,
+                              gagner plus de Service chez Acomusec .
+                        </p>
+                    </div>
+                </div>
+
+                <div class="close">
+                    <p>&#10005;</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        var passshow = document.getElementById("passshow");
+        var icon_pass = document.getElementById("icon_pass");
+        icon_pass.addEventListener('click',()=>{
+            if(passshow.type == "password")
+               {
+                   passshow.type = "text";
+                   icon_pass.src = "icon/eye_visible.png";
+               }
+            else
+               {
+                   passshow.type = "Password";
+                   icon_pass.src = "icon/eye_hide.png";
+               }
+        });
+
+        var sho = document.querySelector(".sho");
+        sho.addEventListener("click",()=>{
+            document.querySelector(".registre").style.display = "block";
+        });
+
+        var closeregistre = document.querySelector(".close");
+        closeregistre.addEventListener('click',()=>{
+            document.querySelector(".registre").style.display = "none";
+
+        });
+
+    </script>
+</body>
+</html>

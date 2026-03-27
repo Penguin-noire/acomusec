@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+*,::after,::before{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style-type: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+/**
+creation des variables utliser dans ce developpement
+**/
+
+:root
+{
+    --text-color-black-filtre:rgba(0, 0, 0, 0.7);
+    --text-color-red:rgba(230, 8, 8, 0.938);
+    --text-color-green:green;
+    --text-color-orange:rgb(255,96,4);
+    --text-color-grey-sous:rgba(128, 128, 128, 0.144);
+    --text-color-black:#000;
+    --text-color-white:#fff;
+    --back-content-color:rgb(248, 245, 245);
+    --color-trace-border: rgba(0, 0, 0, 0.24);
+    --text-color-blue-ciel:rgba(101, 101, 236, 0.781);
+    --text-color-stars:rgb(187, 170, 20);
+}
+/**
+ fin de creation des varibales .................
+**/
+.txt-header ul{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    background-color: var(--text-color-orange);
+    padding: 5px;
+}
+.txt-header ul li a{
+    color: var(--text-color-white);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+}
+.txt-header ul li:nth-child(1){
+    border: 1px double var(--text-color-white);
+    padding: 3px;
+    overflow: hidden;
+}
+.txt-header ul li:nth-child(1) a:hover{
+    background: var(--text-color-white);
+    color: var(--text-color-orange);
+    padding: 2px;
+    transition: .5s ease-out;
+}
+.txt-header ul li:nth-child(2) a img{
+    width: 15px;
+}
+/**fin de cration du partie orange de l'entete du site**/
+
+/**designe des link sous la barre orange*/
+header{
+    position: sticky;
+    top: 0px;
+    z-index: 1;
+}
+.header-link .link-tete{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    background-color: var(--text-color-white);
+    padding: 10px;
+}
+.header-link .link-tete .nav1 a img{
+    width: 60px;
+}
+.header-link .link-tete .nav1:hover img{
+    transform: scale(1.1);
+    transition: .4s ease-in-out;
+}
+.header-link .link-tete ul{
+    display: flex;
+    flex-wrap: wrap;
+}
+.header-link .link-tete ul li{
+    padding: 0 20px;
+}
+.header-link .link-tete ul li a{
+    color: var(--text-color-black-filtre);
+    font-size: 20px;
+}
+.header-link .link-tete ul li a:hover{
+    border-bottom: 2px solid var(--text-color-orange);
+    color: var(--text-color-orange);
+    transition: .2s ease-out;
+}
+.header-link .link-tete .nav2{
+    display: flex;
+    margin: 8px 0 0 0;
+}
+.header-link .link-tete .nav2 ul li a img{
+    width: 15px;
+}
+.header-link .link-tete .nav2 ul:nth-child(1) li:nth-child(5) a{
+    color: var(--text-color-white);
+    background-color: var(--text-color-orange);
+    padding: 2px;
+    border-radius: 3px;
+}
+
+
+/***dsdsdsdsdsdsdsd888888888888888888*************/
+.header-link .link-tete .nav2 ul:nth-child(2) li:nth-child(1) ol
+{
+    border: 1px solid rgb(248, 245, 245);
+    padding: 3px;
+    background-color: rgb(248, 245, 245);
+    position: absolute;
+    display: none;
+    border-radius: 4px;
+    z-index: 1;
+
+}
+.header-link .link-tete .nav2 ul:nth-child(2) li:nth-child(1) ol li a{
+    font-size: 15px;
+   
+}
+.header-link .link-tete .nav2 ul:nth-child(2) li:nth-child(1):hover ol{
+    display: block;
+    animation: agence 1.5s;
+}
+
+
+
+
+.header-link .link-tete .nav2 ul:nth-child(2) li:nth-child(3) ol
+{
+   border: 1px solid rgb(248, 245, 245);
+   padding: 3px;
+   background-color: rgb(248, 245, 245);
+   position: absolute;
+   display: none;
+   border-radius: 4px;
+   z-index: 1;
+}
+.header-link .link-tete .nav2 ul:nth-child(2) li:nth-child(3) ol h3{
+    text-align: center;
+    padding: 5px;
+}
+.header-link .link-tete .nav2 ul:nth-child(2) li:nth-child(3):hover ol{
+    display: block;
+    animation: agence 1.5s;
+}
+@keyframes agence{
+    from{
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to{
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.zz{
+    color: var(--text-color-red);
+    font-size: 12px;
+    position: absolute;
+}
+.zx{
+    color: var(--text-color-red);
+    font-size: 10px;
+    position: absolute;
+
+}

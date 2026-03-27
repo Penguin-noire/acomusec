@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+*,::after,::before{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style-type: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+/**
+creation des variables utliser dans ce developpement
+**/
+
+:root
+{
+    --text-color-black-filtre:rgba(0, 0, 0, 0.7);
+    --text-color-red:rgba(230, 8, 8, 0.938);
+    --text-color-green:green;
+    --text-color-orange:rgb(255,96,4);
+    --text-color-grey-sous:rgba(128, 128, 128, 0.144);
+    --text-color-black:#000;
+    --text-color-white:#fff;
+    --back-content-color:rgb(248, 245, 245);
+    --color-trace-border: rgba(0, 0, 0, 0.24);
+    --text-color-blue-ciel:rgba(101, 101, 236, 0.781);
+    --text-color-stars:rgb(187, 170, 20);
+}
+/**
+ fin de creation des varibales .................
+**/
+.grand-form .form form{
+    border: 1px solid var(--color-trace-border);
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    padding: 30px;
+    border-radius: 10px;
+}
+.grand-form .form form .logo{
+    display: flex;
+    justify-content: center;
+}
+.grand-form .form form .logo a img{
+    width: 150px;
+}
+.grand-form .form  form .adresse .sous-adresse{
+    display: flex;
+}
+.grand-form .form  form .adresse .sous-adresse input{
+    width: 320px;
+    border-right: none;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.574);
+    border-left: 2px solid rgba(0, 0, 0, 0.574);
+    border-top: 2px solid rgba(0, 0, 0, 0.574);
+    font-size: 19px;
+    outline: none;
+}
+.grand-form .form  form .adresse .sous-adresse img{
+    width: 30px;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.574);
+    border-top: 2px solid rgba(0, 0, 0, 0.574);
+    border-right: 2px solid rgba(0, 0, 0, 0.574);
+}
+
+.grand-form .form  form .adresse{
+    margin: 10px 0 20px;
+}
+.grand-form .form  form .adresse label{
+    font-size: 12px;
+    color: var(--text-color-black);
+}
+.grand-form .form  form .forgot
+{
+    display: flex;
+    justify-content: space-between;
+}
+.grand-form .form  form .forgot .co2 a{
+    color: var(--text-color-black);
+}
+.grand-form .form  form .forgot .co2 a:hover{
+    color: var(--text-color-orange);
+    cursor: pointer;
+}
+.grand-form .form  form .connexion{
+    margin: 10px 0 20px;
+}
+.grand-form .form  form .connexion input{
+    width: 350px;
+    height: 30px;
+    font-size: 18px;
+    color: var(--text-color-white);
+    background-color: var(--text-color-orange);
+    border: none;
+    cursor: pointer;
+
+}
+.grand-form .form  form .compte p{
+    font-size: 15px;
+}
+.grand-form .form  form .compte p span{
+    color: var(--text-color-orange);
+    cursor: pointer;
+}
+.grand-form .form  form .compte p span:hover{
+    border-bottom: 2px solid var(--text-color-orange);
+
+}
+.grand-form .form  form .connexion input:hover{
+    background: rgb(148, 45, 7);
+}
+
+/**registre css et ces demande**/
+.registre{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.774);
+    width: 100%;
+    height: 100vh;
+    z-index: 1;
+    animation: pup 1s;
+    display: none;
+}
+@keyframes pup{
+    from{
+        opacity: 0;
+        transform: scale(0.6);
+      
+    }
+    to{
+        opacity: 1;
+        transform: scale(1);
+        transition: ease-in-out;
+        
+    }
+}
+
+
+
+.registre .sous-registre{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+ 
+}
+.sous-registre form{
+
+    background-color: var(--text-color-white);
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 3px 2px 4px 2px var(--text-color-grey-sous);
+}
+
+.sous-registre form h3{
+    text-align: center;
+    color: var(--text-color-orange);
+}
+.sous-registre form .di-1{
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0 10px;
+}
+.sous-registre form .di-1 input{
+    width: 400px;
+    height: 35px;
+    outline: none;
+}
+.sous-registre form .di-2 input{
+    width: 200px;
+    color: var(--text-color-white);
+    background-color: var(--text-color-orange);
+    border: none;
+    height: 30px;
+    border-radius: 4px;
+    margin: 10px 0 10px;
+    cursor: pointer;
+}
+.sous-registre form .di-3{
+    width: 100px;
+    margin: 10px 0 5px;
+}
+.sous-registre form .di-3 img{
+    width: 100%;
+    margin-left: 120px;
+}
+.sous-registre .back{
+    width: 250px;
+    margin-left: 15px;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+.sous-registre .back .text{
+    position: absolute;
+    top: 0px;
+    background-color: #000000a2;
+    width: 250px;
+    height: 100%;
+    color: var(--text-color-white);
+}
+.sous-registre .back .text h1{
+    text-align: center;
+    font-size: 40px;
+    margin: 5px 0 5px;
+    color: var(--text-color-orange);
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke-width: 1px;
+}
+.sous-registre .back .text p{
+    padding: 3px;
+    line-height: 20px;
+}
+
+.sous-registre .back img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.sous-registre .close p{
+    background-color: var(--text-color-white);
+    padding: 5px;
+    font-size: 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.sous-registre .close p:hover{
+    transform: scale(1.2);
+    transition: .4s ease-in-out;
+}
+.sous-registre .close
+{
+    margin-left: 20px;
+}
+.test{
+    transition: .5s all ease-in-out;
+}

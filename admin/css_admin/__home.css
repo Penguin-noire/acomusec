@@ -1,0 +1,356 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+*,::after,::before{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style-type: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+/**
+creation des variables utliser dans ce developpement
+**/
+
+:root
+{
+    --text-color-black-filtre:rgba(0, 0, 0, 0.7);
+    --text-color-red:rgba(230, 8, 8, 0.938);
+    --text-color-green:green;
+    --text-color-orange:rgb(255,96,4);
+    --text-color-grey-sous:rgba(128, 128, 128, 0.144);
+    --text-color-black:#000;
+    --text-color-white:#fff;
+    --back-content-color:rgb(248, 245, 245);
+    --color-trace-border: rgba(0, 0, 0, 0.24);
+    --text-color-blue-ciel:rgba(101, 101, 236, 0.781);
+    --text-color-stars:rgb(187, 170, 20);
+    --text-color-background:rgb(236, 236, 236);
+}
+/**
+ fin de creation des varibales .................
+**/
+body{
+    background-color: var(--text-color-background);
+}
+
+.section{
+    margin-left: auto;
+    margin-right: auto;
+    width: 1220px;
+    background-color: rgba(255, 255, 255, 0.336);
+    padding: 1px;
+    box-shadow: 2px 3px 4px 3px grey;
+}
+.section .contenue{
+    width: 100%;
+    height: 98vh;
+    display: flex;
+    margin: 5px;
+}
+/**initialisation des trois parties qui se trouve sur dashboard**/
+.contenue .part1{
+    width: 200px;
+    height: 100%;
+    background-color: var(--text-color-white);
+}
+.contenue .part2{
+    width: 800px;
+    height: 100%;
+    overflow: auto;
+    padding: 5px;
+}
+.contenue .part3{
+    width: 200px;
+    height: 100%;
+    background-color: var(--text-color-white);
+    padding: 2px;
+}
+/**commencement du partie un avec des link et logo**/
+.contenue .part1 .logo{
+    width: 200px;
+    padding: 3px;
+}
+.contenue .part1 .logo img{
+    width: 100%;
+}
+.contenue .part1 .link{
+    margin-top: 20px;
+}
+.contenue .part1 .link ol{
+    line-height: 40px;
+    margin-left: 20px;
+}
+.contenue .part1 .link ol li a img{
+    width: 15px;
+}
+.contenue .part1 .link ol li a{
+    font-size: 20px;
+    color: var(--text-color-black-filtre);
+}
+.contenue .part1 .link ol li a span
+{
+    color: var(--text-color-white);
+    background-color: var(--text-color-red);
+    border-radius: 10px;
+    padding: 3px;
+    font-size: 10px;
+    position: relative;
+    top: -10px;
+}
+.contenue .part1 .link ol li:hover 
+{
+    background-image: linear-gradient(to right,rgb(180, 59, 3),rgb(243, 197, 113));
+    margin-left: -20px;
+    padding: 4px;
+    transition: .5s ease-in-out;
+}
+.contenue .part1 .link ol li:hover a{
+    color: var(--text-color-white);
+}
+.contenue .part1 .compte
+{
+    border-top: 2px solid grey;
+    text-align: center;
+
+}
+.contenue .part1 .compte a ol{
+    margin-top: 20px;
+}
+.contenue .part1 .compte a img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.contenue .part1 .compte a ol li:nth-child(2){
+    color: var(--text-color-black-filtre);
+}
+.contenue .part1 .compte a ol li:nth-child(3){
+    color: var(--text-color-green);
+}
+
+
+/**partie two***/
+.contenue .part2 .tete{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.tete ol:nth-child(2) li img{
+    width: 22px;
+    cursor: pointer;
+}
+.tete ol:nth-child(2) 
+{
+    display: flex;
+}
+.tete ol:nth-child(2) li{
+    padding: 0 40px;
+}
+.tete ol:nth-child(2) li span
+{
+    color: var(--text-color-white);
+    background-color: var(--text-color-red);
+    position: absolute;
+    padding: 2px;
+    font-size: 10px;
+    border-radius: 20px;
+}
+
+
+
+/***migration sur la partie trois**/
+.contenue .part3 .activites
+{
+    border-bottom: 1px solid grey;
+}
+.contenue .part3 .activites h4{
+    text-align: center;
+    padding: 5px 0 10px 0  ;
+    color: var(--text-color-black-filtre);
+}
+
+.activites .recent{
+    display: flex;
+    gap: 20px;
+    margin-left: 10px;
+    
+}
+.activites .recent .un img
+{
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.activites .recent .deux ol li{
+    font-size: 12px;
+    margin-top: 2px;
+}
+.contenue .part3 .tache .title
+{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.contenue .part3 .tache h4{
+    color: var(--text-color-black-filtre);
+}
+.contenue .part3 .tache a{
+    color: var(--text-color-orange);
+}
+.contenue .part3 .tache .tache-content li
+{
+    font-size: 15px;
+    color: var(--text-color-black-filtre);
+}
+.contenue .part3 .tache .tache-content li span
+{
+    font-weight: bold;
+    font-size: 17px;
+    margin-right: 5px;
+}
+.contenue .part3 .tache .from p
+{
+    padding: 5px;
+    border: 2px dashed var(--text-color-black-filtre);
+    text-align: center;
+    color: var(--text-color-black-filtre);
+}
+.contenue .part3 .tache .from{
+    margin: 10px 0 10px;
+    padding: 3px;
+}
+.contenue .part3 .tache .from p:hover {
+    border-color: var(--text-color-orange);
+    cursor: pointer;
+}
+.contenue .part3 .tache .message .part1
+{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.contenue .part3 .tache .message .part1 h4
+{
+    color: var(--text-color-black-filtre);
+}
+.contenue .part3 .tache .priver
+{
+    display: flex;
+    margin: 10px 0 10px 0;
+}
+.contenue .part3 .tache .priver ol:nth-child(1)
+{
+    margin-left: 10px;
+}
+.contenue .part3 .tache .priver ol:nth-child(1) li a img
+{
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+
+}
+.contenue .part3 .tache ol:nth-child(2) li
+{
+    margin:0 0 5px 10px;
+}
+.contenue .part3 .tache ol:nth-child(2) li a
+{
+    color: var(--text-color-white);
+    background-color: var(--text-color-blue-ciel);
+    padding: 4px;
+    border-radius: 4px;
+}
+/*************/
+.comme
+{
+    width: 100%;
+    height: 300px;
+    background-image: linear-gradient(rgb(236, 99, 7),rgb(231, 169, 111));
+    clip-path: polygon(0 0, 100% 1%, 100% 95%, 75% 100%, 61% 93%, 38% 100%, 19% 92%, 0 100%);
+    position: relative;
+}
+.comme .title
+{
+    text-align: center;
+    color: var(--text-color-white);
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.part2 .tache-hidde
+{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: #0000009a;
+    width: 100%;
+    height: 100vh;
+    display: none;
+    animation: az 1.5s;
+    overflow: auto;
+    
+}
+@keyframes az{
+    from{
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to{
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+.part2 .tache-hidde .content-tache
+{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+}
+.part2 .tache-hidde .content-tache form
+{
+    display: flex;
+    flex-direction: column;
+    line-height: 50px;
+    width: 400px;
+    border-radius: 1px solid var(--text-color-white);
+    background-color: var(--text-color-white);
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow:2px 3px 4px 3px #d67d1827;
+    overflow: hidden;
+    position: relative;
+}
+.part2 .tache-hidde .content-tache form textarea
+{
+    margin: 10px 0 30px 0;
+    outline: none;
+}
+.part2 .tache-hidde .content-tache form input[type="submit"]
+{
+    height: 40px;
+    color: var(--text-color-white);
+    background-color: var(--text-color-orange);
+    border: none;
+    cursor: pointer;
+    border-radius: 3px;
+}
+.part2 .tache-hidde .content-tache form input{
+    outline: none;
+}
+.part2 .tache-hidde .content-tache form label{
+    color: var(--text-color-black-filtre);
+}
+.part2 .tache-hidde .content-tache form span
+{
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}

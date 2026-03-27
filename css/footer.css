@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+*,::after,::before{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style-type: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+/**
+creation des variables utliser dans ce developpement
+**/
+
+:root
+{
+    --text-color-black-filtre:rgba(0, 0, 0, 0.7);
+    --text-color-red:rgba(230, 8, 8, 0.938);
+    --text-color-green:green;
+    --text-color-orange:rgb(255,96,4);
+    --text-color-grey-sous:rgba(128, 128, 128, 0.144);
+    --text-color-black:#000;
+    --text-color-white:#fff;
+    --back-content-color:rgb(248, 245, 245);
+    --color-trace-border: rgba(0, 0, 0, 0.24);
+    --text-color-blue-ciel:rgba(101, 101, 236, 0.781);
+    --text-color-stars:rgb(187, 170, 20);
+}
+/**
+ fin de creation des varibales .................
+**/
+
+.grand-footer .footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.footer{
+    padding: 40px;
+}
+.grand-footer h1{
+    color: rgba(0, 0, 0, 0.301);
+    background-color: rgba(221, 217, 217, 0.096);
+    padding: 10px;
+    text-align: center;
+    font-size: 80px;
+}
+.grand-footer .tete-footer ol
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: var(--text-color-orange);
+    margin-bottom: 20px;
+    width: 100%;
+    padding: 20px;
+}
+.grand-footer .tete-footer ol li{
+    padding: 0 20px;
+    font-size: 30px;
+    color: var(--text-color-white);
+   
+}
+
+.footer h2{
+    color: var(--text-color-black-filtre);
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 30px;
+}
+.footer .colo1{
+    width:200px;
+} 
+.footer .colo1 img{
+    width: 100%;
+}
+.footer .colo4 ol{
+    display: flex;
+}
+.footer .colo4 ol li{
+    padding: 0 10px;
+}
+.footer .colo4 ol li img{
+    width:40px ;
+
+}
+.footer .colo2 ol li{
+    line-height: 25px;
+
+}
+.footer .colo3 ol li{
+    line-height: 35px;
+}
+
+.footer .colo-4 ol li img
+{
+    width: 15px;
+    margin: 0 4px 0 0;
+}
+.footer .colo-4 ol li span
+{
+    font-weight: bold;
+}
+
+
+.pied{
+    width: 100%;
+    background-color: var(--text-color-orange);
+    color: var(--text-color-white);
+    text-align: center;
+    padding: 10px;
+    font-size: 18px;
+}
